@@ -1,13 +1,17 @@
 ![BLACKARCH OPS | GrapheneOS-Installation-Guide](file_000000005d0c81fbbec6fb971f8543a0.png)
 
-# BLACKARCH OPS | GrapheneOS Installation Guide
+<h1 align="center">GrapheneOS Installation Guide</h1>
 
-![GrapheneOS](https://img.shields.io/badge/GrapheneOS-Security-black?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-Pixel-darkred?style=for-the-badge&logo=android)
-![Linux](https://img.shields.io/badge/Linux-Supported-black?style=for-the-badge&logo=linux)
-![WebUSB](https://img.shields.io/badge/WebUSB-Installation-darkred?style=for-the-badge)
+<p align="center">
+  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="Google Pixel" src="https://img.shields.io/badge/Google_Pixel-101015?style=for-the-badge&amp;logo=google&amp;logoColor=E82127">
+  <img alt="Chromium" src="https://img.shields.io/badge/Chromium-101015?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="WebUSB" src="https://img.shields.io/badge/WebUSB-101015?style=for-the-badge&amp;logoColor=E82127">
+</p>
 
-**RESEARCH & INVESTIGATION | MOBILE SECURITY**
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation | Mobile Security</strong></p>
 
 [Español](README.es.md) · [Official installer](https://grapheneos.org/install/web) · [Requirements](docs/requirements.md) · [Verification](docs/verification.md)
 
@@ -46,3 +50,8 @@ Check the official compatibility list. Supported options include Chrome, Edge, C
 ## Independence
 
 BLACKARCH OPS is an independent educational project, not affiliated with or endorsed by GrapheneOS or Google. All upstream credit belongs to the respective developers. This repository distributes documentation only, not firmware or modified installers.
+
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.)
