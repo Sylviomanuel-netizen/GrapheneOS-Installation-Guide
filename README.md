@@ -1,3 +1,5 @@
+![BLACKARCH OPS | GrapheneOS-Installation-Guide](file_000000005d0c81fbbec6fb971f8543a0.png)
+
 # BLACKARCH OPS | GrapheneOS Installation Guide
 
 ![GrapheneOS](https://img.shields.io/badge/GrapheneOS-Security-black?style=for-the-badge)
