@@ -5,12 +5,12 @@
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 
 <p align="center">
-  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=grapheneos">
   <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
   <img alt="Google Pixel" src="https://img.shields.io/badge/Google_Pixel-101015?style=for-the-badge&amp;logo=google&amp;logoColor=E82127">
   <img alt="Chromium" src="https://img.shields.io/badge/Chromium-101015?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=E82127">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
-  <img alt="WebUSB" src="https://img.shields.io/badge/WebUSB-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="WebUSB" src="https://img.shields.io/badge/WebUSB-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFODIxMjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMjFWM20tMyAzIDMtMyAzIDNNMTIgMTNsLTYtM1Y2bTYgMTEgNi0zdi00Ii8%2BPGNpcmNsZSBjeD0iNiIgY3k9IjQiIHI9IjIiLz48cmVjdCB4PSIxNiIgeT0iNiIgd2lkdGg9IjQiIGhlaWdodD0iNCIvPjwvc3ZnPg%3D%3D">
 </p>
 
 [Español](README.es.md) · [Official installer](https://grapheneos.org/install/web) · [Requirements](docs/requirements.md) · [Verification](docs/verification.md)
