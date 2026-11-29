@@ -2,6 +2,8 @@
 
 <h1 align="center">GrapheneOS Installation Guide</h1>
 
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
+
 <p align="center">
   <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127">
   <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
@@ -10,8 +12,6 @@
   <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
   <img alt="WebUSB" src="https://img.shields.io/badge/WebUSB-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
-
-<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation | Mobile Security</strong></p>
 
 [Español](README.es.md) · [Official installer](https://grapheneos.org/install/web) · [Requirements](docs/requirements.md) · [Verification](docs/verification.md)
 
